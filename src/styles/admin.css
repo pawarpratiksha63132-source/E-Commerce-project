@@ -1,0 +1,80 @@
+.admin-shell {
+  min-height: calc(100vh - 76px);
+  display: grid;
+  grid-template-columns: 238px minmax(0, 1fr);
+  background: #f7f7fb;
+  color: #24233a;
+}
+.admin-sidebar {
+  position: sticky;
+  top: 76px;
+  height: calc(100vh - 76px);
+  padding: 28px 17px 20px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-right: 1px solid #ecebf2;
+}
+.admin-brand { padding: 0 13px 32px; color: var(--purple); font: 800 21px Manrope, sans-serif; }
+.admin-brand span { color: var(--navy); }
+.admin-sidebar-label,.admin-kicker { color: #9998aa; font-size: 10px; font-weight: 800; letter-spacing: .13em; }
+.admin-sidebar-label { padding: 0 13px 12px; }
+.admin-side-link { display: flex; align-items: center; gap: 13px; padding: 12px 13px; margin: 2px 0; border-radius: 8px; color: #6d6b7d; font-size: 13px; font-weight: 600; }
+.admin-side-link:hover,.admin-side-link.active { color: var(--purple); background: #f2efff; }
+.admin-side-link:first-letter { font-size: 18px; }
+.admin-sidebar-bottom { display: flex; align-items: center; gap: 11px; margin-top: auto; padding: 18px 8px 0; border-top: 1px solid #efedf4; font-size: 12px; }
+.admin-sidebar-bottom strong,.admin-sidebar-bottom small { display: block; }
+.admin-sidebar-bottom small { color: #9290a1; margin-top: 3px; }
+.admin-avatar { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #ece7ff; color: var(--purple); font-weight: 800; }
+.admin-content { width: min(1280px, 100%); margin: 0 auto; padding: 30px clamp(20px, 4vw, 52px) 60px; }
+.admin-topbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 25px; }
+.admin-topbar h1 { margin: 5px 0 0; font: 800 28px Manrope, sans-serif; letter-spacing: -.04em; }
+.admin-add-button { padding: 11px 16px; font-size: 13px; }
+.admin-add-button svg { font-size: 19px; }
+.admin-welcome { position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: center; min-height: 160px; padding: 27px 32px; border-radius: 14px; color: #fff; background: linear-gradient(110deg, #332078, #6848d9); }
+.admin-welcome-tag { color: #d5caff; font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+.admin-welcome h2 { margin: 10px 0 5px; font: 800 23px Manrope, sans-serif; }
+.admin-welcome p { margin: 0; color: #e3dcff; font-size: 13px; }
+.admin-welcome-art { position: absolute; right: 45px; top: -62px; color: #ffffff1b; font-size: 260px; line-height: 1; }
+.admin-metrics { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; margin: 22px 0; }
+.admin-metric-card { min-width: 0; padding: 18px; border: 1px solid #eeedf4; border-radius: 12px; background: #fff; box-shadow: 0 5px 18px #25204406; }
+.admin-metric-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; color: #757386; font-size: 12px; font-weight: 600; }
+.admin-metric-icon { display: grid; place-items: center; width: 34px; height: 34px; flex: 0 0 auto; border-radius: 9px; background: #f2efff; color: var(--purple); }
+.admin-metric-card > strong { display: block; margin: 13px 0 4px; font: 800 25px Manrope, sans-serif; }
+.admin-metric-card > small { color: #9a98a8; font-size: 10px; }
+.admin-products-panel { overflow: hidden; border: 1px solid #eeedf4; border-radius: 12px; background: #fff; }
+.admin-panel-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 22px; }
+.admin-panel-heading h2 { margin: 0; font: 800 17px Manrope,sans-serif; }
+.admin-panel-heading p { margin: 5px 0 0; color: #9290a1; font-size: 11px; }
+.admin-text-link { color: var(--purple); font-size: 11px; font-weight: 700; white-space: nowrap; }
+.admin-text-link span { margin-left: 5px; }
+.admin-table-wrap { overflow-x: auto; }
+.admin-table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+.admin-table th { padding: 11px 20px; color: #9997a6; background: #faf9fc; font-size: 9px; letter-spacing: .08em; }
+.admin-table td { padding: 12px 20px; border-top: 1px solid #f0eff4; color: #6d6b7c; font-size: 11px; }
+.admin-product-cell { display: flex; align-items: center; gap: 11px; min-width: 230px; }
+.admin-product-cell img { width: 39px; height: 39px; border-radius: 7px; object-fit: cover; background: #f5f3fa; }
+.admin-product-cell strong,.admin-product-cell small { display: block; max-width: 230px; overflow: hidden; text-overflow: ellipsis; }
+.admin-product-cell strong { color: #302e42; font-size: 11px; }
+.admin-product-cell small { margin-top: 4px; color: #a09eac; font-size: 9px; }
+.admin-price { color: #302e42 !important; font-weight: 700; }
+.admin-status { display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 20px; color: #19845d; background: #eaf8f1; font-size: 9px; font-weight: 700; }
+.admin-status i { width: 5px; height: 5px; border-radius: 50%; background: #25ae76; }
+.admin-row-link { color: var(--purple); font-weight: 700; }
+.admin-table-foot { padding: 0 20px 15px; color: #9997a6; font-size: 10px; }
+@media (max-width: 1050px) { .admin-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 700px) {
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-sidebar { position: static; height: auto; padding: 14px 18px; flex-direction: row; align-items: center; gap: 10px; overflow-x: auto; border-right: 0; border-bottom: 1px solid #ecebf2; }
+  .admin-brand { padding: 0 10px 0 0; font-size: 17px; }
+  .admin-sidebar-label,.admin-sidebar-bottom { display: none; }
+  .admin-side-link { flex: 0 0 auto; padding: 9px; font-size: 11px; }
+  .admin-content { padding: 23px 15px 42px; }
+  .admin-topbar h1 { font-size: 24px; }
+  .admin-welcome { min-height: 145px; padding: 22px; }
+  .admin-welcome h2 { max-width: 220px; font-size: 20px; }
+  .admin-welcome-art { right: 12px; font-size: 180px; }
+  .admin-metrics { gap: 10px; }
+  .admin-metric-card { padding: 13px; }
+}
+@media (max-width: 420px) { .admin-add-button { padding: 10px; font-size: 11px; } .admin-metric-top { align-items: flex-start; font-size: 10px; } .admin-panel-heading { padding: 16px; } }

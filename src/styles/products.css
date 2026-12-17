@@ -1,0 +1,285 @@
+﻿/* File: src/styles/products.css
+   Purpose: Implements the products part of the ShopSphere storefront.
+*/
+
+/* Style rules for .listing-heading. */
+.listing-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+/* Style rules for .listing-heading h1. */
+.listing-heading h1 {
+  margin: 7px 0 3px;
+}
+/* Style rules for .listing-heading p. */
+.listing-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+/* Style rules for .sort-control. */
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 12px;
+}
+/* Style rules for .sort-control select. */
+.sort-control select {
+  border: 1px solid var(--border);
+  padding: 10px;
+  border-radius: 6px;
+  background: white;
+  color: var(--text);
+}
+/* Style rules for .listing-layout. */
+.listing-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+}
+/* Style rules for .filter-panel. */
+.filter-panel {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  height: max-content;
+}
+/* Style rules for .filter-panel h2. */
+.filter-panel h2 {
+  font: 700 17px Manrope;
+  margin: 0 0 19px;
+}
+/* Style rules for .filter-panel h3. */
+.filter-panel h3 {
+  font-size: 13px;
+  margin: 0 0 11px;
+}
+/* Style rules for .category-filter. */
+.category-filter {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: 0;
+  padding: 9px 0;
+  color: #656176;
+  text-align: left;
+  font-size: 13px;
+}
+/* Style rules for .category-filter span. */
+.category-filter span {
+  font-size: 11px;
+  color: #9995a5;
+}
+.category-filter.active,
+/* Style rules for .category-filter:hover. */
+.category-filter:hover {
+  color: var(--purple);
+  font-weight: 700;
+}
+/* Style rules for .price-filter-title. */
+.price-filter-title {
+  margin-top: 23px !important;
+}
+/* Style rules for .range-label. */
+.range-label {
+  font-size: 12px;
+  color: var(--muted);
+}
+/* Style rules for .range-label input. */
+.range-label input {
+  display: block;
+  width: 100%;
+  accent-color: var(--purple);
+  margin-top: 9px;
+}
+/* Style rules for .clear-filter. */
+.clear-filter {
+  color: var(--purple);
+  background: none;
+  border: 0;
+  padding: 10px 0 0;
+  font-size: 12px;
+  font-weight: 700;
+}
+/* Style rules for .listing-grid. */
+.listing-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-content: start;
+}
+/* Style rules for .no-results. */
+.no-results {
+  grid-column: 1/-1;
+  background: var(--light-lavender);
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+}
+/* Style rules for .no-results p. */
+.no-results p {
+  color: var(--muted);
+}
+/* Style rules for .category-page-grid. */
+.category-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+/* Style rules for .category-tile. */
+.category-tile {
+  position: relative;
+  min-height: 160px;
+  padding: 24px;
+  border: 1px solid #ffffff25;
+  border-radius: 10px;
+  background: var(--light-lavender);
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  gap: 8px;
+  isolation: isolate;
+  overflow: hidden;
+  box-shadow: 0 8px 24px #17143d12;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+.category-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px #17143d25;
+}
+.category-tile-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.category-tile:hover .category-tile-image {
+  transform: scale(1.06);
+}
+.category-tile::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, #17143d05 15%, #17143dba 100%);
+}
+/* Style rules for the category title. */
+.category-tile-copy {
+  font: 800 22px Manrope;
+  color: #fff;
+  text-shadow: 0 1px 5px #090b4660;
+}
+/* Style rules for the category collection link. */
+.category-tile-link {
+  font-size: 12px;
+  color: #ffffffdf;
+}
+/* Style rules for .deal-banner. */
+.deal-banner {
+  background: var(--lavender);
+  padding: 38px;
+  border-radius: 12px;
+  text-align: center;
+  margin: 5px 0 38px;
+}
+/* Style rules for .deal-banner > svg. */
+.deal-banner > svg {
+  display: block;
+  margin: 0 auto 10px;
+  color: var(--purple);
+  font-size: 32px;
+}
+/* Style rules for .deal-banner h1. */
+.deal-banner h1 {
+  font: 800 clamp(30px, 4vw, 44px) Manrope;
+  color: var(--navy);
+  margin: 10px;
+}
+/* Style rules for .deal-banner p. */
+.deal-banner p {
+  color: var(--muted);
+  margin: 0 0 20px;
+}
+/* Style rules for .deals-heading. */
+.deals-heading {
+  margin-bottom: 20px;
+}
+@media (max-width: 900px) {
+  .listing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .listing-layout {
+    grid-template-columns: 190px 1fr;
+  }
+  .category-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 620px) {
+  .page-shell {
+    width: calc(100% - 32px);
+    padding: 26px 0 55px;
+  }
+  .listing-heading {
+    align-items: start;
+    gap: 15px;
+    flex-direction: column;
+  }
+  .sort-control {
+    align-self: stretch;
+    justify-content: space-between;
+  }
+  .sort-control select {
+    flex: 1;
+  }
+  .listing-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .filter-panel {
+    padding: 14px;
+  }
+  .filter-panel h2 {
+    margin-bottom: 10px;
+  }
+  .filter-panel h3 {
+    margin-top: 8px;
+  }
+  .filter-panel > .category-filter {
+    display: inline-flex;
+    width: auto;
+    margin-right: 13px;
+    gap: 5px;
+  }
+  .filter-panel .category-filter span {
+    display: none;
+  }
+  .price-filter-title {
+    margin-top: 10px !important;
+  }
+  .listing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+  .category-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .category-tile {
+    min-height: 125px;
+    padding: 15px;
+  }
+  .deal-banner {
+    padding: 30px 18px;
+  }
+}

@@ -1,0 +1,29 @@
+﻿/* File: src/styles/error.css
+   Purpose: Implements the error part of the ShopSphere storefront.
+*/
+
+/* Style rules for .app-error. */
+.app-error {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px;
+  color: var(--text);
+}
+/* Style rules for .app-error h1. */
+.app-error h1 {
+  font:
+    800 clamp(27px, 4vw, 38px) Manrope,
+    sans-serif;
+  margin: 0 0 10px;
+}
+/* Style rules for .app-error p. */
+.app-error p {
+  max-width: 520px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0 0 20px;
+}

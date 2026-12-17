@@ -1,0 +1,176 @@
+﻿/* File: src/styles/categories.css
+   Purpose: Implements the categories part of the ShopSphere storefront.
+*/
+
+/* Style rules for .category-grid. */
+.category-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+/* Style rules for .category-card. */
+.category-card {
+  aspect-ratio: 1.22;
+  min-height: 205px;
+  justify-content: flex-start;
+  align-items: flex-end;
+  padding: 21px;
+  border: 0;
+  border-radius: 13px;
+  box-shadow: 0 5px 18px #160a3512;
+  isolation: isolate;
+}
+/* Style rules for .category-card:after. */
+.category-card:after {
+  display: none;
+}
+/* Style rules for .category-image. */
+.category-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+/* Style rules for .category-card:hover .category-image. */
+.category-card:hover .category-image {
+  transform: scale(1.07);
+}
+/* Style rules for .category-shade. */
+.category-shade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #090b4610 8%,
+    #090b4630 40%,
+    #090b46de 100%
+  );
+  transition: background 0.25s ease;
+}
+/* Style rules for .category-card:hover .category-shade. */
+.category-card:hover .category-shade {
+  background: linear-gradient(
+    180deg,
+    #090b4610 0%,
+    #35108055 40%,
+    #351080ed 100%
+  );
+}
+/* Style rules for .category-card .category-icon. */
+.category-card .category-icon {
+  top: 15px;
+  left: 15px;
+  width: 42px;
+  height: 42px;
+  background: #fff;
+  color: var(--purple);
+  box-shadow: 0 3px 12px #090b4620;
+}
+/* Style rules for .category-card .category-icon svg. */
+.category-card .category-icon svg {
+  font-size: 22px;
+}
+/* Style rules for .category-copy. */
+.category-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-width: calc(100% - 48px);
+  color: #fff;
+  text-shadow: 0 1px 5px #090b4660;
+}
+/* Style rules for .category-copy strong. */
+.category-copy strong {
+  position: static;
+  color: #fff;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.2;
+  text-shadow: none;
+}
+/* Style rules for .category-copy > span. */
+.category-copy > span {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #ffffffd9;
+}
+/* Style rules for .category-arrow. */
+.category-arrow {
+  position: absolute;
+  right: 18px;
+  bottom: 19px;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #ffffff90;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+/* Style rules for .category-arrow svg. */
+.category-arrow svg {
+  font-size: 18px;
+}
+/* Style rules for .category-card:hover .category-arrow. */
+.category-card:hover .category-arrow {
+  background: #fff;
+  color: var(--purple);
+  transform: translateX(2px);
+}
+/* Style rules for .category-card:focus-visible. */
+.category-card:focus-visible {
+  outline: 3px solid #a88bf3;
+  outline-offset: 3px;
+}
+@media (max-width: 1000px) {
+  .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+  }
+  .category-card {
+    min-height: 190px;
+  }
+}
+@media (max-width: 650px) {
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+  .category-card {
+    aspect-ratio: 0.98;
+    min-height: 158px;
+    padding: 14px;
+    border-radius: 10px;
+  }
+  .category-card .category-icon {
+    top: 10px;
+    left: 10px;
+    width: 34px;
+    height: 34px;
+  }
+  .category-card .category-icon svg {
+    font-size: 19px;
+  }
+  .category-copy strong {
+    font-size: 15px;
+  }
+  .category-copy > span {
+    font-size: 10px;
+  }
+  .category-arrow {
+    right: 10px;
+    bottom: 12px;
+    width: 29px;
+    height: 29px;
+  }
+  .category-arrow svg {
+    font-size: 16px;
+  }
+}

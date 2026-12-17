@@ -1,0 +1,1011 @@
+﻿/* File: src/styles/pages.css
+   Purpose: Implements the pages part of the ShopSphere storefront.
+*/
+
+/* Style rules for .detail-layout. */
+.add-product-form {
+  max-width: 760px;
+  display: grid;
+  gap: 18px;
+  margin: 28px 0 56px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+}
+.add-product-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--ink);
+  font-weight: 700;
+}
+.add-product-form input,
+.add-product-form select,
+.add-product-form textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: #fff;
+  font: inherit;
+}
+.add-product-form textarea { resize: vertical; }
+.add-product-preview {
+  width: 180px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--light-lavender);
+}
+.add-product-preview img { width: 100%; height: 100%; object-fit: contain; }
+.add-product-form .button-outline { justify-self: start; }
+
+/* Style rules for .detail-layout. */
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 52px;
+}
+/* Style rules for .detail-gallery. */
+.detail-gallery {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 14px;
+  align-items: start;
+}
+/* Style rules for .thumbnail-list. */
+.thumbnail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+/* Style rules for .thumbnail. */
+.thumbnail {
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: #fff;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+/* Style rules for .thumbnail.active. */
+.thumbnail.active {
+  border-color: var(--purple);
+}
+/* Style rules for .thumbnail img. */
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* Style rules for .detail-image. */
+.detail-image {
+  background: var(--light-lavender);
+  border-radius: 12px;
+  aspect-ratio: 0.9;
+  overflow: hidden;
+}
+/* Style rules for .detail-image img. */
+.detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+/* Style rules for .detail-copy h1. */
+.detail-copy h1 {
+  font: 800 clamp(29px, 3.5vw, 40px)/1.2 Manrope;
+  letter-spacing: -0.04em;
+  margin: 8px 0 12px;
+}
+/* Style rules for .detail-rating. */
+.detail-rating {
+  margin-bottom: 17px;
+}
+/* Style rules for .detail-price. */
+.detail-price {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+/* Style rules for .detail-price strong. */
+.detail-price strong {
+  font-size: 26px;
+}
+/* Style rules for .detail-price del. */
+.detail-price del {
+  color: #9692a2;
+}
+/* Style rules for .detail-price > span. */
+.detail-price > span {
+  font-size: 11px;
+  color: var(--red);
+  font-weight: 800;
+  background: #fdebef;
+  border-radius: 4px;
+  padding: 5px 7px;
+}
+/* Style rules for .detail-copy > p. */
+.detail-copy > p {
+  line-height: 1.8;
+  color: #666478;
+  font-size: 14px;
+}
+/* Style rules for .color-select. */
+.color-select {
+  margin: 22px 0;
+}
+/* Style rules for .color-select > strong. */
+.color-select > strong {
+  font-size: 13px;
+}
+/* Style rules for .color-select > div. */
+.color-select > div {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+/* Style rules for .color-swatch. */
+.color-swatch {
+  width: 25px;
+  height: 25px;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #ccc;
+}
+/* Style rules for .color-swatch.active. */
+.color-swatch.active {
+  box-shadow: 0 0 0 2px var(--purple);
+}
+/* Style rules for .detail-actions. */
+.detail-actions {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+/* Style rules for .quantity-control. */
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  height: 44px;
+  border-radius: 6px;
+}
+/* Style rules for .quantity-control button. */
+.quantity-control button {
+  height: 100%;
+  width: 36px;
+  border: 0;
+  background: #fff;
+  color: var(--purple);
+  display: grid;
+  place-items: center;
+}
+/* Style rules for .quantity-control button svg. */
+.quantity-control button svg {
+  font-size: 17px;
+}
+/* Style rules for .quantity-control span. */
+.quantity-control span {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+}
+.detail-actions .button-primary,
+/* Style rules for .detail-actions .button-outline. */
+.detail-actions .button-outline {
+  height: 44px;
+}
+/* Style rules for .detail-wishlist. */
+.detail-wishlist {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--purple);
+  font-size: 22px;
+}
+/* Style rules for .detail-promises. */
+.detail-promises {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  border-block: 1px solid var(--border);
+  padding: 17px 0;
+  margin: 23px 0;
+}
+/* Style rules for .detail-promises span. */
+.detail-promises span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #656176;
+  font-size: 11px;
+}
+/* Style rules for .detail-promises svg. */
+.detail-promises svg {
+  font-size: 17px;
+  color: var(--purple);
+}
+/* Style rules for .product-tabs h2. */
+.product-tabs h2 {
+  font: 700 16px Manrope;
+  margin: 18px 0 6px;
+}
+/* Style rules for .product-tabs p. */
+.product-tabs p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+/* Style rules for .product-tabs dl. */
+.product-tabs dl {
+  font-size: 12px;
+}
+/* Style rules for .product-tabs dl div. */
+.product-tabs dl div {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  padding: 9px 0;
+}
+/* Style rules for .product-tabs dt. */
+.product-tabs dt {
+  width: 45%;
+  color: var(--muted);
+}
+/* Style rules for .product-tabs dd. */
+.product-tabs dd {
+  margin: 0;
+  font-weight: 600;
+}
+/* Style rules for .item-count. */
+.item-count {
+  font: 500 16px "DM Sans";
+  letter-spacing: 0;
+  color: var(--muted);
+}
+/* Style rules for .cart-layout. */
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1.65fr 0.9fr;
+  align-items: start;
+  gap: 28px;
+}
+/* Style rules for .cart-line. */
+.cart-line {
+  display: grid;
+  grid-template-columns: 112px 1fr auto;
+  gap: 17px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+/* Style rules for .cart-product-img. */
+.cart-product-img {
+  width: 112px;
+  height: 120px;
+  background: var(--light-lavender);
+  border-radius: 8px;
+}
+/* Style rules for .cart-product-img img. */
+.cart-product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 7px;
+  mix-blend-mode: multiply;
+}
+/* Style rules for .cart-product-info. */
+.cart-product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+/* Style rules for .cart-product-name. */
+.cart-product-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+/* Style rules for .cart-product-info > span. */
+.cart-product-info > span {
+  font-size: 11px;
+  color: var(--muted);
+}
+/* Style rules for .cart-product-info > strong. */
+.cart-product-info > strong {
+  font-size: 14px;
+  margin-top: 3px;
+}
+/* Style rules for .cart-product-info .quantity-control. */
+.cart-product-info .quantity-control {
+  height: 32px;
+  margin-top: 3px;
+}
+/* Style rules for .cart-product-info .quantity-control button. */
+.cart-product-info .quantity-control button {
+  width: 30px;
+}
+/* Style rules for .cart-line-end. */
+.cart-line-end {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+}
+/* Style rules for .cart-line-end > strong. */
+.cart-line-end > strong {
+  font-size: 14px;
+}
+/* Style rules for .delete-button. */
+.delete-button {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  border: 0;
+  background: none;
+  color: #8e899a;
+  font-size: 11px;
+}
+/* Style rules for .delete-button:hover. */
+.delete-button:hover {
+  color: var(--red);
+}
+/* Style rules for .delete-button svg. */
+.delete-button svg {
+  font-size: 17px;
+}
+/* Style rules for .cart-list > .inline-link. */
+.cart-list > .inline-link {
+  display: inline-block;
+  margin-top: 21px;
+}
+/* Style rules for .order-summary. */
+.order-summary {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 21px;
+  background: #fff;
+  box-shadow: 0 8px 24px #28105b0a;
+}
+/* Style rules for .order-summary h2. */
+.order-summary h2 {
+  font: 700 18px Manrope;
+  margin: 0 0 18px;
+}
+/* Style rules for .order-summary > div:not(.checkout-item). */
+.order-summary > div:not(.checkout-item) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 8px 0;
+  font-size: 13px;
+  color: #666478;
+}
+/* Style rules for .order-summary > div strong. */
+.order-summary > div strong {
+  color: var(--text);
+}
+/* Style rules for .order-summary hr. */
+.order-summary hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 11px 0;
+}
+/* Style rules for .order-summary .summary-total. */
+.order-summary .summary-total {
+  font-size: 16px;
+  color: var(--text);
+}
+/* Style rules for .secure-note. */
+.secure-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: 11px;
+  margin: 12px 0 0;
+}
+/* Style rules for .checkout-progress. */
+.checkout-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 520px;
+  margin: 0 0 28px;
+  color: #a09cac;
+  font-size: 12px;
+}
+/* Style rules for .checkout-progress i. */
+.checkout-progress i {
+  height: 1px;
+  flex: 1;
+  background: var(--border);
+}
+.checkout-progress .done,
+/* Style rules for .checkout-progress .current. */
+.checkout-progress .current {
+  color: var(--purple);
+  font-weight: 700;
+}
+/* Style rules for .checkout-layout. */
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.8fr;
+  align-items: start;
+  gap: 30px;
+}
+/* Style rules for .checkout-form. */
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+/* Style rules for .checkout-form section. */
+.checkout-form section {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+}
+/* Style rules for .checkout-form section h2. */
+.checkout-form section h2 {
+  font: 700 17px Manrope;
+  margin: 0 0 16px;
+}
+/* Style rules for .form-grid. */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.form-grid label,
+/* Style rules for .auth-card form > label. */
+.auth-card form > label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.form-grid input,
+.form-grid select,
+/* Style rules for .auth-card input:not([type="checkbox"]). */
+.auth-card input:not([type="checkbox"]) {
+  height: 42px;
+  border: 1px solid #ded9e9;
+  border-radius: 6px;
+  padding: 0 11px;
+  background: #fff;
+  color: var(--text);
+}
+.form-grid input:focus,
+.form-grid select:focus,
+/* Style rules for .auth-card input:focus. */
+.auth-card input:focus {
+  border-color: var(--purple);
+  outline: 2px solid #5520d820;
+}
+/* Style rules for .span-2. */
+.span-2 {
+  grid-column: span 2;
+}
+/* Style rules for .payment-option. */
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+/* Style rules for .payment-option:has(input:checked). */
+.payment-option:has(input:checked) {
+  border-color: var(--purple);
+  background: var(--light-lavender);
+}
+/* Style rules for .payment-option > input. */
+.payment-option > input {
+  accent-color: var(--purple);
+}
+/* Style rules for .payment-option span. */
+.payment-option span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+/* Style rules for .payment-option strong. */
+.payment-option strong {
+  font-size: 12px;
+}
+/* Style rules for .payment-option small. */
+.payment-option small {
+  font-size: 11px;
+  color: var(--muted);
+}
+/* Style rules for .checkout-item. */
+.checkout-item {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 0;
+  font-size: 11px;
+}
+/* Style rules for .checkout-item img. */
+.checkout-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background: var(--light-lavender);
+  border-radius: 5px;
+}
+/* Style rules for .checkout-item strong. */
+.checkout-item strong {
+  font-size: 11px;
+}
+/* Style rules for .confirmation-page. */
+.confirmation-page {
+  max-width: 620px;
+  margin: 42px auto 80px;
+  padding: 40px 24px;
+  text-align: center;
+}
+/* Style rules for .confirmation-icon. */
+.confirmation-icon {
+  font-size: 74px !important;
+  color: var(--green);
+}
+/* Style rules for .confirmation-page h1. */
+.confirmation-page h1 {
+  font: 800 clamp(28px, 4vw, 38px) Manrope;
+  margin: 10px 0;
+}
+/* Style rules for .confirmation-page > p:not(.demo-note). */
+.confirmation-page > p:not(.demo-note) {
+  color: var(--muted);
+}
+/* Style rules for .confirmation-card. */
+.confirmation-card {
+  margin: 25px 0;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 7px 20px;
+  background: var(--light-lavender);
+}
+/* Style rules for .confirmation-card div. */
+.confirmation-card div {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+/* Style rules for .confirmation-card div:last-child. */
+.confirmation-card div:last-child {
+  border: 0;
+}
+/* Style rules for .confirmation-card span. */
+.confirmation-card span {
+  color: var(--muted);
+}
+/* Style rules for .confirmation-card strong. */
+.confirmation-card strong {
+  color: var(--text);
+}
+/* Style rules for .auth-page. */
+.auth-page {
+  max-width: 1130px;
+  width: calc(100% - 48px);
+  min-height: 650px;
+  margin: 42px auto 70px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px #26105210;
+}
+/* Style rules for .auth-card. */
+.auth-card {
+  padding: 50px clamp(28px, 5vw, 62px);
+  align-self: center;
+}
+/* Style rules for .auth-card h1. */
+.auth-card h1 {
+  font: 800 32px Manrope;
+  letter-spacing: -0.04em;
+  margin: 9px 0;
+}
+/* Style rules for .auth-subtitle. */
+.auth-subtitle {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+/* Style rules for .auth-card form. */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+/* Style rules for .auth-card form > label. */
+.auth-card form > label {
+  gap: 7px;
+}
+/* Style rules for .password-field. */
+.password-field {
+  position: relative;
+}
+/* Style rules for .password-field input. */
+.password-field input {
+  width: 100%;
+  padding-right: 45px !important;
+}
+/* Style rules for .password-field button. */
+.password-field button {
+  position: absolute;
+  right: 6px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+}
+/* Style rules for .password-field svg. */
+.password-field svg {
+  font-size: 19px;
+}
+/* Style rules for .remember-row. */
+.remember-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.remember-row > a,
+/* Style rules for .auth-switch a. */
+.auth-switch a {
+  color: var(--purple);
+  font-weight: 700;
+}
+/* Style rules for .check-label. */
+.check-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+}
+/* Style rules for .check-label input. */
+.check-label input {
+  accent-color: var(--purple);
+}
+/* Style rules for .auth-switch. */
+.auth-switch {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 19px 0 0;
+}
+/* Style rules for .auth-art. */
+.auth-art {
+  position: relative;
+  min-height: 100%;
+  background: var(--lavender);
+}
+/* Style rules for .auth-art img. */
+.auth-art img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Style rules for .auth-art:after. */
+.auth-art:after {
+  content: "";
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(transparent, #090b46c9);
+}
+/* Style rules for .auth-art > div. */
+.auth-art > div {
+  position: absolute;
+  z-index: 1;
+  bottom: 42px;
+  left: 36px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+/* Style rules for .auth-art strong. */
+.auth-art strong {
+  font: 800 30px/1.2 Manrope;
+}
+/* Style rules for .auth-art span. */
+.auth-art span {
+  font-size: 13px;
+}
+/* Style rules for .register-page. */
+.register-page {
+  min-height: 700px;
+}
+/* Style rules for .register-page .auth-card. */
+.register-page .auth-card {
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+/* Style rules for .terms. */
+.terms {
+  margin: 2px 0;
+}
+/* Style rules for .about-hero. */
+.about-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  background: var(--light-lavender);
+  padding: 30px;
+  border-radius: 14px;
+}
+/* Style rules for .about-hero h1. */
+.about-hero h1 {
+  font: 800 clamp(32px, 4.5vw, 49px)/1.14 Manrope;
+  letter-spacing: -0.045em;
+  color: var(--navy);
+  margin: 10px 0;
+}
+/* Style rules for .about-hero p. */
+.about-hero p {
+  line-height: 1.8;
+  color: #68657a;
+  margin: 0 0 23px;
+}
+/* Style rules for .about-hero img. */
+.about-hero img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/* Style rules for .about-story. */
+.about-story {
+  max-width: 760px;
+  text-align: center;
+  margin: 65px auto;
+}
+/* Style rules for .about-story h2. */
+.about-story h2 {
+  font-size: 32px;
+}
+/* Style rules for .about-story p. */
+.about-story p {
+  color: var(--muted);
+  line-height: 1.9;
+}
+/* Style rules for .values-grid. */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+/* Style rules for .values-grid article. */
+.values-grid article {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+}
+/* Style rules for .values-grid article > span. */
+.values-grid article > span {
+  font-size: 12px;
+  color: var(--purple);
+  font-weight: 800;
+}
+/* Style rules for .values-grid h3. */
+.values-grid h3 {
+  font: 700 19px Manrope;
+  margin: 14px 0 8px;
+}
+/* Style rules for .values-grid p. */
+.values-grid p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0;
+}
+/* Style rules for .about-benefits. */
+.about-benefits {
+  text-align: center;
+  margin: 60px 0 10px;
+}
+/* Style rules for .about-benefits .benefit-row. */
+.about-benefits .benefit-row {
+  padding: 25px 0;
+}
+/* Style rules for .about-benefits .benefit. */
+.about-benefits .benefit {
+  justify-content: center;
+}
+/* Style rules for .stats-grid. */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 38px;
+}
+/* Style rules for .stats-grid > div. */
+.stats-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 22px 10px;
+  background: var(--lavender);
+  border-radius: 9px;
+}
+/* Style rules for .stats-grid strong. */
+.stats-grid strong {
+  font: 800 26px Manrope;
+  color: var(--purple);
+}
+/* Style rules for .stats-grid span. */
+.stats-grid span {
+  font-size: 12px;
+  color: #666478;
+}
+/* Style rules for .centered. */
+.centered {
+  text-align: center;
+  max-width: 470px;
+  margin: 16px auto;
+}
+@media (max-width: 900px) {
+  .detail-layout {
+    gap: 28px;
+  }
+  .detail-gallery {
+    grid-template-columns: 55px 1fr;
+  }
+  .cart-layout,
+  .checkout-layout {
+    grid-template-columns: 1fr 300px;
+  }
+  .auth-page {
+    min-height: 570px;
+  }
+  .auth-card {
+    padding: 35px 30px;
+  }
+  .auth-art strong {
+    font-size: 25px;
+  }
+}
+@media (max-width: 700px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .detail-gallery {
+    grid-template-columns: 55px 1fr;
+  }
+  .detail-image {
+    max-height: 420px;
+  }
+  .detail-image img {
+    object-fit: contain;
+  }
+  .cart-layout,
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+  .order-summary {
+    order: 2;
+  }
+  .cart-line {
+    grid-template-columns: 82px 1fr auto;
+    gap: 11px;
+  }
+  .cart-product-img {
+    width: 82px;
+    height: 95px;
+  }
+  .cart-line-end {
+    min-width: 55px;
+  }
+  .auth-page {
+    width: calc(100% - 28px);
+    grid-template-columns: 1fr;
+    margin: 22px auto 44px;
+  }
+  .auth-card {
+    padding: 30px 23px;
+  }
+  .auth-art {
+    min-height: 230px;
+    grid-row: 1;
+  }
+  .auth-art img {
+    object-position: center 45%;
+  }
+  .auth-art > div {
+    left: 22px;
+    bottom: 21px;
+  }
+  .auth-art strong {
+    font-size: 24px;
+  }
+  .register-page .auth-art {
+    grid-row: 1;
+  }
+  .form-grid {
+    gap: 11px;
+  }
+  .about-hero {
+    grid-template-columns: 1fr;
+    padding: 21px;
+    gap: 18px;
+  }
+  .about-hero img {
+    height: 240px;
+  }
+  .about-story {
+    margin: 42px auto;
+  }
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-benefits .benefit-row {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 450px) {
+  .cart-line {
+    grid-template-columns: 68px 1fr;
+  }
+  .cart-product-img {
+    width: 68px;
+    height: 78px;
+  }
+  .cart-line-end {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+  }
+  .cart-product-info {
+    grid-column: 2;
+  }
+  .cart-line-end > strong {
+    margin-right: auto;
+  }
+  .detail-actions {
+    gap: 7px;
+  }
+  .detail-actions .button-primary,
+  .detail-actions .button-outline {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+  .checkout-progress {
+    gap: 6px;
+    font-size: 10px;
+  }
+  .checkout-form section {
+    padding: 15px;
+  }
+  .page-shell > h1 {
+    font-size: 31px;
+  }
+}
